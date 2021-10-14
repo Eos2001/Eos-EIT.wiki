@@ -1,17 +1,17 @@
 Welcome to the Eos-EIT wiki!
 
 
-#Intruction
+## Intruction
 
-#Skateboard register
+## Skateboard register
 
-#Persona
+## Persona
 
-#Resource list
+## Resource list
 |Deliverables    |Resource name                  |Amount of resource           |
 |----------------|-------------------------------|-----------------------------|
 |Task          |Description           |
 |1.0 Planning    |Team member meeting    |2 hours * 50$|100S
-#Meeting reports
+## Meeting reports
 
-#Gantt chart
+## Gantt chart
